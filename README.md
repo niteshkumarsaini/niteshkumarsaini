@@ -98,7 +98,7 @@ A microservices-based banking application focused on account management, payment
 
 <p>
   <a href="https://github.com/niteshkumarsaini/Digital-Banking-System">
-    <img src="https://img.shields.io/static/v1?label=GitHub&message=Explore%20Project&color=2F81F7&style=for-the-badge&logo=github" alt="Explore Project">
+ <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="20" alt="GitHub">
   </a>
 </p>
 
