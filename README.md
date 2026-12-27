@@ -1,115 +1,58 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=190&section=header&text=NITESH%20KUMAR&fontSize=48&fontColor=E6EDF3&fontAlignY=42&desc=JAVA%20BACKEND%20ENGINEER&descSize=17&descColor=00C9A7&descAlignY=68" width="100%" />
+Nitesh Kumar
 
-<br/>
+Java Backend Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Building+Reliable+Backend+Systems;Java+%7C+Spring+Boot+%7C+Microservices;Designing+Scalable+REST+APIs;Exploring+Distributed+Systems" />
+Building scalable backend applications | REST APIs | Microservices
 
-<br/><br/>
+<br>
 
-<a href="https://github.com/niteshkumarsaini">
-<img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=flat-square&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/niteshkumar--/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" />
-</a>
-<a href="mailto:niteshsaini1296@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-161B22?style=flat-square&logo=gmail&logoColor=EA4335" />
-</a>
+
+
+
 
 </div>
 
-<br/>
+About Me
 
-About
+I'm a Java Backend Developer with 2.7+ years of professional experience in developing backend applications, REST APIs, and microservices.
 
-I'm a Java Backend Developer with 2.7+ years of professional experience building backend applications, REST APIs, and microservices-based systems.
+My experience includes payment aggregator platforms, merchant onboarding, transaction processing, authentication, and enterprise HRMS applications.
 
-My experience includes payment processing platforms, merchant onboarding, transaction management, authentication, and enterprise HRMS applications.
-
-I enjoy solving backend engineering problems and building reliable, maintainable, and scalable software.
-
-Focus: Backend Engineering & Distributed Systems
+I enjoy designing reliable backend systems, solving engineering problems, and continuously improving my technical skills.
 
 Primary Language: Java
 
 Backend: Spring Boot, Spring Security, Hibernate, JPA
 
-Databases: MySQL, Redis
+Architecture: Microservices, REST APIs
 
-Architecture: Microservices, REST APIs, Event-Driven Systems
+Database: MySQL, Redis
 
-Currently Exploring: System Design, Kafka, Distributed Systems
+Messaging: Apache Kafka
 
-Technical Expertise
+Tools: Git, Docker, Maven, Postman, AWS
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Currently Learning: System Design and Distributed Systems
 
-Backend Engineering
-
-Java
-
-Spring Boot
-
-Spring Security
-
-Spring Data JPA
-
-Hibernate
-
-Microservices
-
-RESTful APIs
-
-JWT Authentication
-
-</td>
-<td width="50%" valign="top">
-
-Infrastructure & Tools
-
-MySQL
-
-Redis
-
-Apache Kafka
-
-Docker
-
-AWS
-
-Git & GitHub
-
-Maven
-
-Postman
-
-</td>
-</tr>
-</table>
+Technology Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,docker,aws,git,github,maven,postman&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,docker,aws,git,github,maven,postman&perline=6" alt="Technology Stack" />
 
 </div>
 
-Selected Projects
+Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+01. Digital Banking System
 
-Digital Banking System
+Microservices-based Banking Application
 
-Microservices-based banking application
+A backend engineering project demonstrating service-based architecture, asynchronous communication, transaction processing, and fraud detection.
 
-A backend-focused project demonstrating distributed services and event-driven communication.
-
-Key Components
+Services and Features
 
 Account Service
 
@@ -117,70 +60,57 @@ Transaction Service
 
 Payment Service
 
-Fraud Detection
+Fraud Detection Service
 
 Notification Service
 
 API Gateway
 
-Kafka Event Communication
+Kafka event communication
 
-Redis Rate Limiting
+Redis rate limiting
 
-Technology
+Razorpay payment integration
 
-Java Spring Boot MySQL Kafka Redis Razorpay
+Technologies: Java · Spring Boot · MySQL · Kafka · Redis
 
-<br/>
 
-<a href="https://github.com/niteshkumarsaini/Digital-Banking-System">
-<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-00C9A7?style=flat-square&logo=github&logoColor=0D1117" />
-</a>
 
-</td>
-<td width="50%" valign="top">
+02. Payment Aggregator
 
-Payment Aggregator
+Payment Processing & Merchant Management
 
-Backend payment processing systems
+Professional backend development experience involving payment aggregator applications.
 
-Professional backend development experience involving merchant payment workflows and payment gateway integrations.
+Core Modules
 
-Key Components
+Merchant onboarding
 
-Merchant Onboarding
+KYC verification
 
-KYC Verification
+Transaction management
 
-Transaction Management
+Payment processing
 
-Payment Processing
+Payment gateway integration
 
-Payment Gateway Integration
+JWT authentication
 
-JWT-Based Authentication
+Transaction status management
 
-Transaction Status Management
+Technologies: Java · Spring Boot · MySQL · REST APIs · JWT · CyberSource
 
-Technology
-
-Java Spring Boot MySQL REST APIs JWT CyberSource
-
-</td>
-</tr>
-</table>
-
-GitHub Statistics
+GitHub Overview
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C9A7&icon_color=00C9A7&text_color=C9D1D9&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" height="165" alt="GitHub Statistics" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=C9D1D9&langs_count=6" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini&layout=compact&hide_border=true&theme=github_dark&langs_count=6" height="165" alt="Most Used Languages" />
 
-<br/><br/>
+<br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=niteshkumarsaini&hide_border=true&background=0D1117&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7&sideLabels=C9D1D9&dates=8B949E" />
+<img src="https://streak-stats.demolab.com?user=niteshkumarsaini&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -192,26 +122,22 @@ Contribution Activity
 
 </div>
 
-Connect
+Let's Connect
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/niteshkumar--/"> <img src="https://img.shields.io/badge/LinkedIn-Professional_Network-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /> </a>
+Interested in Java Backend Development opportunities and engineering collaborations.
 
-<a href="mailto:niteshsaini1296@gmail.com"> <img src="https://img.shields.io/badge/Email-Get_In_Touch-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" /> </a>
+<br>
 
-<a href="https://github.com/niteshkumarsaini"> <img src="https://img.shields.io/badge/GitHub-Explore_My_Work-161B22?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
-<br/><br/>
 
-Open to opportunities in Java Backend Development.
 
-<br/>
 
-<img src="https://komarev.com/ghpvc/?username=niteshkumarsaini&label=PROFILE+VIEWS&color=00C9A7&style=flat-square" />
 
-<br/><br/>
 
-<sub>Designed & Developed by Nitesh Kumar</sub>
+<br>
+
+<sub>Building. Learning. Improving. One commit at a time.</sub>
 
 </div>
