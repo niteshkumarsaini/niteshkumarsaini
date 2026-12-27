@@ -1,143 +1,133 @@
-<div align="center">
+\<!-- Profile Header -->
 
-Nitesh Kumar
+\<h1 align="center">Hi, I'm Nitesh Kumar 👋\</h1>
 
-Java Backend Developer
+\<h3 align="center">Java Backend Developer | Spring Boot | Microservices\</h3>
 
-Building scalable backend applications | REST APIs | Microservices
+\<p align="center">
+&#x20; Building scalable backend applications and RESTful services.
+\</p>
 
-<br>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/niteshkumar--/](https://www.linkedin.com/in/niteshkumar--/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:niteshsaini1296\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/niteshkumarsaini](https://github.com/niteshkumarsaini)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub"/>
+&#x20; \</a>
+\</p>
 
+---
 
+## 👨‍💻 About Me
 
+- 💼 Java Backend Developer with **2.7+ years of experience**.
+- ☕ Experienced in **Java, Spring Boot, REST APIs and Microservices**.
+- 🔐 Worked with Spring Security, JWT authentication and role-based access control.
+- 💳 Experience developing payment aggregator and transaction management systems.
+- 🏦 Currently building a **Digital Banking System** using microservices.
+- 🌱 Exploring distributed systems, Kafka and scalable backend architecture.
+- 🤝 Interested in collaborating on Java and backend development projects.
 
+---
 
-</div>
+## 🛠️ Technical Skills
 
-About Me
+### Programming Languages
 
-I'm a Java Backend Developer with 2.7+ years of professional experience in developing backend applications, REST APIs, and microservices.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,python](https://skillicons.dev/icons?i=java,js,python)" />
+\</p>
 
-My experience includes payment aggregator platforms, merchant onboarding, transaction processing, authentication, and enterprise HRMS applications.
+### Backend Development
 
-I enjoy designing reliable backend systems, solving engineering problems, and continuously improving my technical skills.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" />
+\</p>
 
-Primary Language: Java
+### Database & Messaging
 
-Backend: Spring Boot, Spring Security, Hibernate, JPA
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,redis,kafka](https://skillicons.dev/icons?i=mysql,redis,kafka)" />
+\</p>
 
-Architecture: Microservices, REST APIs
+### Tools & Technologies
 
-Database: MySQL, Redis
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,aws,git,github,postman,vscode,idea](https://skillicons.dev/icons?i=docker,aws,git,github,postman,vscode,idea)" />
+\</p>
 
-Messaging: Apache Kafka
+**Other Skills:** REST APIs, Microservices, Spring Security, JWT, JPA, Hibernate, Maven, JDBC.
 
-Tools: Git, Docker, Maven, Postman, AWS
+---
 
-Currently Learning: System Design and Distributed Systems
+## 🚀 Featured Projects
 
-Technology Stack
+### 🏦 Digital Banking System
 
-<div align="center">
+A microservices-based banking application designed to manage banking operations and payment transactions.
 
-<img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,docker,aws,git,github,maven,postman&perline=6" alt="Technology Stack" />
+**Tech Stack:** Java, Spring Boot, Microservices, MySQL, Kafka, Redis, Razorpay.
 
-</div>
+**Key Features:**
 
-Featured Projects
+- Account and transaction management.
+- Payment processing with Razorpay integration.
+- Fraud detection using event-driven communication.
+- Kafka-based asynchronous messaging.
+- Redis-based rate limiting.
+- API Gateway for centralized request routing.
 
-01. Digital Banking System
+\<p>
+&#x20; \<a href="[https://github.com/niteshkumarsaini/Digital-Banking-System](https://github.com/niteshkumarsaini/Digital-Banking-System)">
+&#x20;   \<img src="[https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
 
-Microservices-based Banking Application
+---
 
-A backend engineering project demonstrating service-based architecture, asynchronous communication, transaction processing, and fraud detection.
+### 💳 Payment Aggregator Platform
 
-Services and Features
+Worked on backend services for a payment aggregator platform.
 
-Account Service
+**Tech Stack:** Java, Spring Boot, REST APIs, MySQL, JWT, CyberSource, GTI Pay.
 
-Transaction Service
+**Key Contributions:**
 
-Payment Service
+- Merchant onboarding and KYC management.
+- Payment transaction processing.
+- Payment gateway integration.
+- Transaction status tracking and notifications.
+- Secure API development using JWT and role-based access control.
 
-Fraud Detection Service
+---
 
-Notification Service
+## 📊 GitHub Statistics
 
-API Gateway
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=niteshkumarsaini\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Stats"/>
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages"/>
+\</p>
 
-Kafka event communication
+---
 
-Redis rate limiting
+## 🐍 Contribution Activity
 
-Razorpay payment integration
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/> \</p>
 
-Technologies: Java · Spring Boot · MySQL · Kafka · Redis
+---
 
+## 📫 Connect With Me
 
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/niteshkumar--/](https://www.linkedin.com/in/niteshkumar--/)">LinkedIn\</a> •
+&#x20; \<a href="mailto\:niteshsaini1296\@gmail.com">Email\</a> •
+&#x20; \<a href="[https://github.com/niteshkumarsaini](https://github.com/niteshkumarsaini)">GitHub\</a>
+\</p>
 
-02. Payment Aggregator
-
-Payment Processing & Merchant Management
-
-Professional backend development experience involving payment aggregator applications.
-
-Core Modules
-
-Merchant onboarding
-
-KYC verification
-
-Transaction management
-
-Payment processing
-
-Payment gateway integration
-
-JWT authentication
-
-Transaction status management
-
-Technologies: Java · Spring Boot · MySQL · REST APIs · JWT · CyberSource
-
-GitHub Overview
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" height="165" alt="GitHub Statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini&layout=compact&hide_border=true&theme=github_dark&langs_count=6" height="165" alt="Most Used Languages" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=niteshkumarsaini&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub Contribution Streak" />
-
-</div>
-
-Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-
-</div>
-
-Let's Connect
-
-<div align="center">
-
-Interested in Java Backend Development opportunities and engineering collaborations.
-
-<br>
-
-
-
-
-
-
-
-<br>
-
-<sub>Building. Learning. Improving. One commit at a time.</sub>
-
-</div>
+\<p align="center">
+&#x20; \<i>Building, learning, and improving one commit at a time.\</i>
+\</p>
