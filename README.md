@@ -97,9 +97,10 @@ A microservices-based banking application focused on account management, payment
 - Used API Gateway for centralized request routing.
 
 <p>
-  <a href="https://github.com/niteshkumarsaini/Digital-Banking-System">
- <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="20" alt="GitHub">
-  </a>
+<a href="YOUR_REPOSITORY_LINK">
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="20" alt="GitHub">
+  <strong> Explore Project →</strong>
+</a>
 </p>
 
 ---
