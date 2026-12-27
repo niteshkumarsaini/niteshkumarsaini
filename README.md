@@ -1,209 +1,195 @@
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9A7&height=220&section=header&text=Nitesh%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20Microservices&descAlignY=60&descSize=17" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=190&section=header&text=NITESH%20KUMAR&fontSize=48&fontColor=E6EDF3&fontAlignY=42&desc=JAVA%20BACKEND%20ENGINEER&descSize=17&descColor=00C9A7&descAlignY=68](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=190\&section=header\&text=NITESH%20KUMAR\&fontSize=48\&fontColor=E6EDF3\&fontAlignY=42\&desc=JAVA%20BACKEND%20ENGINEER\&descSize=17\&descColor=00C9A7\&descAlignY=68)" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices;Building+Scalable+REST+APIs;Exploring+Distributed+Systems;Turning+Coffee+Into+Code+%E2%98%95" />
+\<br/>
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Building+Reliable+Backend+Systems;Java+%7C+Spring+Boot+%7C+Microservices;Designing+Scalable+REST+APIs;Exploring+Distributed+Systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=400\&size=16\&duration=3000\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=650\&lines=Building+Reliable+Backend+Systems;Java+%7C+Spring+Boot+%7C+Microservices;Designing+Scalable+REST+APIs;Exploring+Distributed+Systems)" />
 
-<img src="https://komarev.com/ghpvc/?username=niteshkumarsaini&label=PROFILE+VIEWS&color=00C9A7&style=for-the-badge" />
+\<br/>\<br/>
 
-</div>
+\<a href="[https://github.com/niteshkumarsaini](https://github.com/niteshkumarsaini)">
+\<img src="[https://img.shields.io/badge/GitHub-Profile-161B22?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-161B22?style=flat-square\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/niteshkumar--/](https://www.linkedin.com/in/niteshkumar--/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square\&logo=linkedin\&logoColor=0A66C2)" />
+\</a>
+\<a href="mailto\:niteshsaini1296\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-161B22?style=flat-square&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-Contact-161B22?style=flat-square\&logo=gmail\&logoColor=EA4335)" />
+\</a>
 
----
+\</div>
 
-## 👨‍💻 About Me
+\<br/>
 
-```java
-public class NiteshKumar {
+## About
 
-    String role = "Java Backend Developer";
-    String experience = "2.7+ Years";
+I'm a Java Backend Developer with **2.7+ years of professional experience** building backend applications, REST APIs, and microservices-based systems.
 
-    String[] skills = {
-        "Java", "Spring Boot", "Microservices",
-        "Hibernate", "JPA", "MySQL",
-        "Spring Security", "REST APIs"
-    };
+My experience includes payment processing platforms, merchant onboarding, transaction management, authentication, and enterprise HRMS applications.
 
-    String currentlyLearning =
-        "System Design & Advanced Microservices";
+I enjoy solving backend engineering problems and building reliable, maintainable, and scalable software.
 
-    String passion =
-        "Building scalable backend applications";
-
-    String goal =
-        "Becoming a better software engineer every day";
-}
-```
-
-- 💼 Software Engineer with **2.7+ years of experience** in backend development.
-- 🚀 Experienced in developing RESTful APIs and microservices-based applications.
-- 💳 Worked on payment aggregator and HRMS applications.
-- 🔭 Exploring distributed systems and scalable architectures.
-- 🌱 Learning advanced Java, Spring Boot, Kafka and System Design.
-- 🤝 Interested in collaborating on challenging backend projects.
+- **Focus:** Backend Engineering & Distributed Systems
+- **Primary Language:** Java
+- **Backend:** Spring Boot, Spring Security, Hibernate, JPA
+- **Databases:** MySQL, Redis
+- **Architecture:** Microservices, REST APIs, Event-Driven Systems
+- **Currently Exploring:** System Design, Kafka, Distributed Systems
 
 ---
 
-## ⚡ Tech Stack & Tools
+## Technical Expertise
 
-### Backend Development
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven" />
-</p>
+### Backend Engineering
 
-### Database & Caching
+- Java
+- Spring Boot
+- Spring Security
+- Spring Data JPA
+- Hibernate
+- Microservices
+- RESTful APIs
+- JWT Authentication
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,redis" />
-</p>
+\</td>
+\<td width="50%" valign="top">
 
-### DevOps & Development Tools
+### Infrastructure & Tools
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=docker,aws,kafka,git,github,postman,vscode,idea" />
-</p>
+- MySQL
+- Redis
+- Apache Kafka
+- Docker
+- AWS
+- Git & GitHub
+- Maven
+- Postman
 
-### Additional Technologies
+\</td>
+\</tr>
+\</table>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
-</p>
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,docker,aws,git,github,maven,postman&theme=dark](https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,docker,aws,git,github,maven,postman\&theme=dark)" />
+
+\</div>
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-<table>
-<tr>
-<td width="50%">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<h3 align="center">🏦 Digital Banking System</h3>
+### Digital Banking System
 
-<div align="center">
+**Microservices-based banking application**
 
-<a href="https://github.com/niteshkumarsaini/Digital-Banking-System">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00C9A7?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+A backend-focused project demonstrating distributed services and event-driven communication.
 
-</div>
+**Key Components**
 
-A microservices-based banking application featuring:
-
-- Account Management
-- Transaction Processing
+- Account Service
+- Transaction Service
+- Payment Service
 - Fraud Detection
+- Notification Service
+- API Gateway
 - Kafka Event Communication
 - Redis Rate Limiting
-- Payment Integration
 
-**Tech:** Java, Spring Boot, MySQL, Kafka, Redis.
+**Technology**
 
-</td>
+`Java` `Spring Boot` `MySQL` `Kafka` `Redis` `Razorpay`
 
-<td width="50%">
+\<br/>
 
-<h3 align="center">💳 Payment Aggregator</h3>
+\<a href="[https://github.com/niteshkumarsaini/Digital-Banking-System](https://github.com/niteshkumarsaini/Digital-Banking-System)">
+\<img src="[https://img.shields.io/badge/EXPLORE_REPOSITORY-00C9A7?style=flat-square&logo=github&logoColor=0D1117](https://img.shields.io/badge/EXPLORE_REPOSITORY-00C9A7?style=flat-square\&logo=github\&logoColor=0D1117)" />
+\</a>
 
-<div align="center">
+\</td>
+\<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/BACKEND_DEVELOPMENT-243B55?style=for-the-badge&logo=java&logoColor=white" />
+### Payment Aggregator
 
-</div>
+**Backend payment processing systems**
 
-Backend development involving:
+Professional backend development experience involving merchant payment workflows and payment gateway integrations.
+
+**Key Components**
 
 - Merchant Onboarding
 - KYC Verification
-- Payment Processing
 - Transaction Management
+- Payment Processing
 - Payment Gateway Integration
-- JWT Authentication
+- JWT-Based Authentication
+- Transaction Status Management
 
-**Tech:** Java, Spring Boot, MySQL, REST APIs, JWT.
+**Technology**
 
-</td>
-</tr>
-</table>
+`Java` `Spring Boot` `MySQL` `REST APIs` `JWT` `CyberSource`
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=niteshkumarsaini&theme=tokyonight&hide_border=true" />
-
-</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🐍 Contribution Activity
+## GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img src="https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C9A7&icon_color=00C9A7&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=niteshkumarsaini\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=00C9A7\&icon_color=00C9A7\&text_color=C9D1D9\&rank_icon=github)" />
 
-</div>
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=C9D1D9&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=00C9A7\&text_color=C9D1D9\&langs_count=6)" />
 
----
+\<br/>\<br/>
 
-## 🏆 GitHub Achievements
+\<img width="70%" src="[https://streak-stats.demolab.com?user=niteshkumarsaini&hide_border=true&background=0D1117&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7&sideLabels=C9D1D9&dates=8B949E](https://streak-stats.demolab.com?user=niteshkumarsaini\&hide_border=true\&background=0D1117\&ring=00C9A7\&fire=00C9A7\&currStreakLabel=00C9A7\&sideLabels=C9D1D9\&dates=8B949E)" />
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=niteshkumarsaini&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
-
-</div>
+\</div>
 
 ---
 
-## 🌐 Let's Connect
+## Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/niteshkumarsaini">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<img src="[https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake" />
 
-<a href="https://www.linkedin.com/in/niteshkumar--/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:niteshsaini1296@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-📧 **Email:** niteshsaini1296@gmail.com
-
-💼 **LinkedIn:** [Nitesh Kumar](https://www.linkedin.com/in/niteshkumar--/)
-
-💻 **GitHub:** [niteshkumarsaini](https://github.com/niteshkumarsaini)
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## Connect
 
-### 💡 "Great software is built one line of code at a time."
+\<div align="center">
 
-**Thanks for visiting my profile!**
+\<a href="[https://www.linkedin.com/in/niteshkumar--/](https://www.linkedin.com/in/niteshkumar--/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Professional_Network-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-Professional_Network-161B22?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" /> \</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:243B55,100:141E30&height=120&section=footer" width="100%" />
+\<a href="mailto\:niteshsaini1296\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Get_In_Touch-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-Get_In_Touch-161B22?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" /> \</a>
 
-</div>
+\<a href="[https://github.com/niteshkumarsaini](https://github.com/niteshkumarsaini)"> \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_Work-161B22?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+**Open to opportunities in Java Backend Development.**
+
+\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=niteshkumarsaini&label=PROFILE+VIEWS&color=00C9A7&style=flat-square](https://komarev.com/ghpvc/?username=niteshkumarsaini\&label=PROFILE+VIEWS\&color=00C9A7\&style=flat-square)" />
+
+\<br/>\<br/>
+
+\<sub>Designed & Developed by Nitesh Kumar\</sub>
+
+\</div>
