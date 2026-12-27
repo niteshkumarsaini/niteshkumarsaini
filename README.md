@@ -1,133 +1,122 @@
-\<!-- Profile Header -->
+<!-- Profile Header -->
 
-\<h1 align="center">Hi, I'm Nitesh Kumar 👋\</h1>
+<h1 align="center">Hi, I'm Nitesh Kumar 👋</h1>
 
-\<h3 align="center">Java Backend Developer | Spring Boot | Microservices\</h3>
+<h3 align="center">Java Backend Developer | Spring Boot | Microservices</h3>
 
-\<p align="center">
-&#x20; Building scalable backend applications and RESTful services.
-\</p>
+<p align="center">   Building scalable backend applications and RESTful services. </p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/niteshkumar--/](https://www.linkedin.com/in/niteshkumar--/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:niteshsaini1296\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/niteshkumarsaini](https://github.com/niteshkumarsaini)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-\</p>
+<p align="center">   <a href="https://www.linkedin.com/in/niteshkumar--/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>   </a>   <a href="mailto:niteshsaini1296@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a>   <a href="https://github.com/niteshkumarsaini">     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>   </a> </p>
 
----
+👨‍💻 About Me
 
-## 👨‍💻 About Me
+💼 Java Backend Developer with 2.7+ years of experience.
 
-- 💼 Java Backend Developer with **2.7+ years of experience**.
-- ☕ Experienced in **Java, Spring Boot, REST APIs and Microservices**.
-- 🔐 Worked with Spring Security, JWT authentication and role-based access control.
-- 💳 Experience developing payment aggregator and transaction management systems.
-- 🏦 Currently building a **Digital Banking System** using microservices.
-- 🌱 Exploring distributed systems, Kafka and scalable backend architecture.
-- 🤝 Interested in collaborating on Java and backend development projects.
+☕ Experienced in Java, Spring Boot, REST APIs and Microservices.
 
----
+🔐 Worked with Spring Security, JWT authentication and role-based access control.
 
-## 🛠️ Technical Skills
+💳 Experience developing payment aggregator and transaction management systems.
 
-### Programming Languages
+🏦 Currently building a Digital Banking System using microservices.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,python](https://skillicons.dev/icons?i=java,js,python)" />
-\</p>
+🌱 Exploring distributed systems, Kafka and scalable backend architecture.
 
-### Backend Development
+🤝 Interested in collaborating on Java and backend development projects.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" />
-\</p>
+🛠️ Technical Skills
 
-### Database & Messaging
+Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,redis,kafka](https://skillicons.dev/icons?i=mysql,redis,kafka)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python" />
+</p>
 
-### Tools & Technologies
+Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,aws,git,github,postman,vscode,idea](https://skillicons.dev/icons?i=docker,aws,git,github,postman,vscode,idea)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
+</p>
 
-**Other Skills:** REST APIs, Microservices, Spring Security, JWT, JPA, Hibernate, Maven, JDBC.
+Database & Messaging
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,redis,kafka" />
+</p>
 
-## 🚀 Featured Projects
+Tools & Technologies
 
-### 🏦 Digital Banking System
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,postman,vscode,idea" />
+</p>
+
+Other Skills: REST APIs, Microservices, Spring Security, JWT, JPA, Hibernate, Maven, JDBC.
+
+🚀 Featured Projects
+
+🏦 Digital Banking System
 
 A microservices-based banking application designed to manage banking operations and payment transactions.
 
-**Tech Stack:** Java, Spring Boot, Microservices, MySQL, Kafka, Redis, Razorpay.
+Tech Stack: Java, Spring Boot, Microservices, MySQL, Kafka, Redis, Razorpay.
 
-**Key Features:**
+Key Features:
 
-- Account and transaction management.
-- Payment processing with Razorpay integration.
-- Fraud detection using event-driven communication.
-- Kafka-based asynchronous messaging.
-- Redis-based rate limiting.
-- API Gateway for centralized request routing.
+Account and transaction management.
 
-\<p>
-&#x20; \<a href="[https://github.com/niteshkumarsaini/Digital-Banking-System](https://github.com/niteshkumarsaini/Digital-Banking-System)">
-&#x20;   \<img src="[https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+Payment processing with Razorpay integration.
 
----
+Fraud detection using event-driven communication.
 
-### 💳 Payment Aggregator Platform
+Kafka-based asynchronous messaging.
+
+Redis-based rate limiting.
+
+API Gateway for centralized request routing.
+
+<p>
+  <a href="https://github.com/niteshkumarsaini/Digital-Banking-System">
+    <img src="https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+💳 Payment Aggregator Platform
 
 Worked on backend services for a payment aggregator platform.
 
-**Tech Stack:** Java, Spring Boot, REST APIs, MySQL, JWT, CyberSource, GTI Pay.
+Tech Stack: Java, Spring Boot, REST APIs, MySQL, JWT, CyberSource, GTI Pay.
 
-**Key Contributions:**
+Key Contributions:
 
-- Merchant onboarding and KYC management.
-- Payment transaction processing.
-- Payment gateway integration.
-- Transaction status tracking and notifications.
-- Secure API development using JWT and role-based access control.
+Merchant onboarding and KYC management.
 
----
+Payment transaction processing.
 
-## 📊 GitHub Statistics
+Payment gateway integration.
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=niteshkumarsaini\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Stats"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages"/>
-\</p>
+Transaction status tracking and notifications.
 
----
+Secure API development using JWT and role-based access control.
 
-## 🐍 Contribution Activity
+📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshkumarsaini&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+</p>
 
----
+🐍 Contribution Activity
 
-## 📫 Connect With Me
+<p align="center">   <img src="https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/> </p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/niteshkumar--/](https://www.linkedin.com/in/niteshkumar--/)">LinkedIn\</a> •
-&#x20; \<a href="mailto\:niteshsaini1296\@gmail.com">Email\</a> •
-&#x20; \<a href="[https://github.com/niteshkumarsaini](https://github.com/niteshkumarsaini)">GitHub\</a>
-\</p>
+📫 Connect With Me
 
-\<p align="center">
-&#x20; \<i>Building, learning, and improving one commit at a time.\</i>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/niteshkumar--/">LinkedIn</a> •
+  <a href="mailto:niteshsaini1296@gmail.com">Email</a> •
+  <a href="https://github.com/niteshkumarsaini">GitHub</a>
+</p>
+
+<p align="center">
+  <i>Building, learning, and improving one commit at a time.</i>
+</p>
