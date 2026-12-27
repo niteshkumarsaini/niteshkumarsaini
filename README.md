@@ -101,7 +101,9 @@ Secure API development using JWT and role-based access control.
 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&theme=github_dark&hide_border=true"
+    alt="GitHub Statistics" />
 </p>
 
 🐍 Contribution Activity
