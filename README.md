@@ -1,115 +1,153 @@
-<!-- Profile Header -->
+<!-- ==================== HEADER ==================== -->
 
 <h1 align="center">Hi, I'm Nitesh Kumar 👋</h1>
 
-<h3 align="center">Java Backend Developer | Spring Boot | Microservices</h3>
+<h3 align="center">
+  Java Backend Developer | Spring Boot | Microservices
+</h3>
 
-<p align="center">   Building scalable backend applications and RESTful services. </p>
-
-<p align="center">   <a href="https://www.linkedin.com/in/niteshkumar--/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>   </a>   <a href="mailto:niteshsaini1296@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a>   <a href="https://github.com/niteshkumarsaini">     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>   </a> </p>
-
-👨‍💻 About Me
-
-💼 Java Backend Developer with 2.7+ years of experience.
-
-☕ Experienced in Java, Spring Boot, REST APIs and Microservices.
-
-🔐 Worked with Spring Security, JWT authentication and role-based access control.
-
-💳 Experience developing payment aggregator and transaction management systems.
-
-🏦 Currently building a Digital Banking System using microservices.
-
-🌱 Exploring distributed systems, Kafka and scalable backend architecture.
-
-🤝 Interested in collaborating on Java and backend development projects.
-
-🛠️ Technical Skills
-
-Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,python" />
+<p align="center">
+  Developing reliable, scalable and secure backend applications.
 </p>
 
-Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
-</p>
-
-Database & Messaging
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,redis,kafka" />
-</p>
-
-Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,postman,vscode,idea" />
-</p>
-
-Other Skills: REST APIs, Microservices, Spring Security, JWT, JPA, Hibernate, Maven, JDBC.
-
-🚀 Featured Projects
-
-🏦 Digital Banking System
-
-A microservices-based banking application designed to manage banking operations and payment transactions.
-
-Tech Stack: Java, Spring Boot, Microservices, MySQL, Kafka, Redis, Razorpay.
-
-Key Features:
-
-Account and transaction management.
-
-Payment processing with Razorpay integration.
-
-Fraud detection using event-driven communication.
-
-Kafka-based asynchronous messaging.
-
-Redis-based rate limiting.
-
-API Gateway for centralized request routing.
-
-<p>
-  <a href="https://github.com/niteshkumarsaini/Digital-Banking-System">
-    <img src="https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/niteshkumar--/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:niteshsaini1296@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/niteshkumarsaini">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
 
-💳 Payment Aggregator Platform
+---
 
-Worked on backend services for a payment aggregator platform.
+<!-- ==================== ABOUT ==================== -->
 
-Tech Stack: Java, Spring Boot, REST APIs, MySQL, JWT, CyberSource, GTI Pay.
+## 👨‍💻 About Me
 
-Key Contributions:
+I'm a Java Backend Developer with **2.7+ years of professional experience**, specializing in building backend applications, REST APIs and microservices-based systems.
 
-Merchant onboarding and KYC management.
+- ☕ Backend development using Java and Spring Boot.
+- 🏗️ Designing and developing RESTful APIs and microservices.
+- 🔐 Implementing authentication and authorization using Spring Security and JWT.
+- 💳 Experience with payment aggregator platforms and payment gateway integrations.
+- 🗄️ Working with relational databases, query optimization and data management.
+- ⚡ Exploring event-driven architecture, Kafka and distributed systems.
 
-Payment transaction processing.
+My focus is on writing clean, maintainable code and building backend systems that solve real-world problems.
 
-Payment gateway integration.
+---
 
-Transaction status tracking and notifications.
+<!-- ==================== TECH STACK ==================== -->
 
-Secure API development using JWT and role-based access control.
+## 🛠️ Tech Stack
 
-🐍 Contribution Activity
+**Languages**
 
-<p align="center">   <img src="https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/> </p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-📫 Connect With Me
+**Backend & Frameworks**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+**Database & Messaging**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+**Cloud & Development Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Additional Technologies**
+
+REST APIs · Microservices · JWT · JPA · JDBC · React.js · HTML · CSS
+
+---
+
+<!-- ==================== PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+### 🏦 Digital Banking System
+
+A microservices-based banking application focused on account management, payment processing, transaction handling and fraud detection.
+
+**Technologies:** Java · Spring Boot · MySQL · Apache Kafka · Redis · Razorpay
+
+**Key Highlights**
+- Developed independent services for account, transaction and payment management.
+- Integrated Razorpay for payment processing and webhook handling.
+- Implemented event-driven communication using Apache Kafka.
+- Built fraud detection functionality using asynchronous events.
+- Implemented Redis-based API rate limiting.
+- Used API Gateway for centralized request routing.
+
+<p>
+  <a href="https://github.com/niteshkumarsaini/Digital-Banking-System">
+    <img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### 💳 Payment Aggregator Platform
+
+Worked on backend development for a payment aggregator platform supporting merchant onboarding and online payment processing.
+
+**Technologies:** Java · Spring Boot · REST APIs · MySQL · JWT · CyberSource · GTI Pay
+
+**Key Highlights**
+- Developed merchant onboarding and KYC management functionality.
+- Integrated payment gateways for transaction processing.
+- Implemented transaction status tracking and notifications.
+- Worked on merchant configuration and payment-related APIs.
+- Implemented secure API access using JWT and role-based authorization.
+
+---
+
+<!-- ==================== CONTRIBUTIONS ==================== -->
+
+## 🐍 Contribution Activity
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/niteshkumar--/">LinkedIn</a> •
-  <a href="mailto:niteshsaini1296@gmail.com">Email</a> •
-  <a href="https://github.com/niteshkumarsaini">GitHub</a>
+  <img
+    src="https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, learning new technologies and collaborating on backend engineering projects.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/niteshkumar--/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:niteshsaini1296@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
-  <i>Building, learning, and improving one commit at a time.</i>
+  <i>Keep learning. Keep building. Keep improving.</i>
 </p>
