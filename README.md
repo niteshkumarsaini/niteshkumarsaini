@@ -98,14 +98,6 @@ Transaction status tracking and notifications.
 
 Secure API development using JWT and role-based access control.
 
-📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=niteshkumarsaini&show_icons=true&theme=github_dark&hide_border=true"
-    alt="GitHub Statistics" />
-</p>
-
 🐍 Contribution Activity
 
 <p align="center">   <img src="https://raw.githubusercontent.com/niteshkumarsaini/niteshkumarsaini/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/> </p>
